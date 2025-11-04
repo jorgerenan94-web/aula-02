@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.container {
+    width: 100%;
+    height: 100vh;
+    background-color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .main-card {
+    width: 95%;
+    height: 85%;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px 0 #00000026;
+    display: flex;
+}
+
+.container .main-card .esquerda {
+    width: 40%;
+    height: 100%;
+    background-color: #58af9c;
+    border-radius: 20px 0 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #ffffff;
+}
+
+.container .main-card .direita {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container .main-card .esquerda h1 {
+    font-size: 42px;
+}
+
+.container .main-card .esquerda p {
+    font-size: 24px;
+    text-align: center;
+    width: 60%;
+}
+
+.container .main-card .esquerda button {
+    width: 35%;
+    height: 40px;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.container .main-card .esquerda button:hover {
+    background-color: #ffffff;
+    color: #58af9c;
+}
+
+.container .main-card .direita h1 {
+    font-size: 42px;
+    color: #58af9c;
+}
+
+.container .main-card .direita .icones {
+    display: flex;
+    gap: 15px;
+}
+
+.container .main-card .direita .icones i {
+    font-size: 24px;
+    color: #99a4a7;
+    border: 1px solid #99a4a7;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.container .main-card .direita p {
+    font-size: 22px;
+    color:#99a4a7;
+}
+
+.container .main-card .direita .input {
+    width: 40%;
+    height: 40px;
+    position: relative;
+    display: flex;
+    margin-bottom: 15px;    
+}
+
+.container .main-card .direita .input input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+    font-size: 18px;
+    padding-left: 40px;
+}
+
+.container .main-card .direita .input i {
+    position: absolute;
+    font-size: 20px;
+    left: 10px;
+    top: 10px;
+    color: #7e8a8c;
+}
+
+.container .main-card .direita button {
+    width: 250px;
+    height: 45px;
+    background-color: #58af9c;
+    border: none;
+    border-radius: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.container .main-card .direita button:hover {
+    background-color: #ffffff;
+    border: 1px solid #58af9c;
+    color: #58af9c;
+}
